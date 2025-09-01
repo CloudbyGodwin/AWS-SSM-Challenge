@@ -1,0 +1,20 @@
+*.env 
+
+# Ignore Terraform state and secrets
+*.tfstate
+*.tfstate.backup
+.terraform/
+terraform.tfvars
+*.tfvars 
+*.tfstate.*
+
+*.terraform.tfstate.lock.info
+*.terraform/.terraform.lock.hcl
+
+# Ignore Ansible artifacts
+*.retry
+
+# Ignore Node/other dependencies if any
+node_modules/
+
+
